@@ -1,6 +1,6 @@
 Welcome to the github-wiki-action wiki!
 
-[[Test Page 1|Test Page 1]]
+[[Test \[ Page 1|Test Page 1]]
 
 testing if I can store coverage reports, but GitHub
 doesn't show line numbers for rst!!!!
