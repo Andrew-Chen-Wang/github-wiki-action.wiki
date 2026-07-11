@@ -5,6 +5,6 @@ wiki. 🥳
 Check [this other page out](./another-page)!
 [This section](./another-page#some＿impꗝrtant＿stuff-) is also pretty important
 
-Links to files in the repository, like [`cli.ts`](https://github.com/Andrew-Chen-Wang/github-wiki-action/blob/64d20d4f80f0a6ddcd08563af2a961b881afe399/cli.ts) or
-[the tests](https://github.com/Andrew-Chen-Wang/github-wiki-action/blob/64d20d4f80f0a6ddcd08563af2a961b881afe399/tests/cli.test.ts), turn into blob view URLs so they keep working
+Links to files in the repository, like [`cli.ts`](https://github.com/Andrew-Chen-Wang/github-wiki-action/blob/28fd5147b712994d46e266d45bf973174e395ac1/cli.ts) or
+[the tests](https://github.com/Andrew-Chen-Wang/github-wiki-action/blob/28fd5147b712994d46e266d45bf973174e395ac1/tests/cli.test.ts), turn into blob view URLs so they keep working
 from the wiki.
